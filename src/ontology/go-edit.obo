@@ -612350,6 +612350,20 @@ is_a: GO:0051191 ! prosthetic group biosynthetic process
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31252" xsd:anyURI
 created_by: dragon-ai-agent
 
+[Term]
+id: GO:7770035
+name: p24 cargo receptor complex
+namespace: cellular_component
+def: "A cargo receptor complex composed of p24 family proteins from four subfamilies (alpha, beta, gamma, and delta) that localizes to endoplasmic reticulum exit sites and cycles between the endoplasmic reticulum and Golgi apparatus. The complex functions as a cargo receptor for selective protein transport, particularly for GPI-anchored proteins, and facilitates cargo selection for packaging into COPII vesicles." [PMID:27569046, PMID:32456004, PMID:34647572]
+synonym: "Emp24 complex" NARROW []
+synonym: "p24 hetero-oligomeric complex" EXACT []
+synonym: "p24 protein complex" EXACT []
+is_a: GO:0062137 ! cargo receptor complex
+relationship: part_of GO:0070971 ! endoplasmic reticulum exit site
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31295" xsd:anyURI
+created_by: dragon-ai-agent
+creation_date: 2026-01-08T02:44:01Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
