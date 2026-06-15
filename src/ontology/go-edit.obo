@@ -286952,7 +286952,6 @@ namespace: biological_process
 def: "Any process that modulates the frequency, rate or extent of the passage or uptake of molecules by the mitochondrial membrane." [GOC:bf]
 synonym: "regulation of mitochondrial envelope permeability" RELATED []
 synonym: "regulation of transport across mitochondrial membrane" EXACT []
-is_a: GO:0007006 ! mitochondrial membrane organization
 is_a: GO:0090559 ! regulation of membrane permeability
 intersection_of: GO:0065007 ! biological regulation
 intersection_of: regulates_characteristic OBA:0000104 ! mitochondrial membrane permeability
