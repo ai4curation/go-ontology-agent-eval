@@ -612350,6 +612350,21 @@ is_a: GO:0051191 ! prosthetic group biosynthetic process
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31252" xsd:anyURI
 created_by: dragon-ai-agent
 
+[Term]
+id: GO:7770035
+name: negative regulation of carbon utilization
+namespace: biological_process
+def: "Any process that stops, prevents, or reduces the frequency, rate or extent of carbon utilization." [GOC:go_curators, PMID:34028542]
+synonym: "down regulation of carbon utilization" EXACT []
+synonym: "down-regulation of carbon utilization" EXACT []
+synonym: "downregulation of carbon utilization" EXACT []
+synonym: "inhibition of carbon utilization" NARROW []
+intersection_of: GO:0065007 ! biological regulation
+intersection_of: negatively_regulates GO:0015976 ! carbon utilization
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31261" xsd:anyURI
+created_by: dragon-ai-agent
+creation_date: 2026-01-08T02:36:51Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
