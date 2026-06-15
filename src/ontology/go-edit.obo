@@ -612350,6 +612350,17 @@ is_a: GO:0051191 ! prosthetic group biosynthetic process
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31252" xsd:anyURI
 created_by: dragon-ai-agent
 
+[Term]
+id: GO:7770036
+name: 4-phosphoerythronate phosphatase activity
+namespace: molecular_function
+def: "Catalysis of the reaction: 4-phospho-D-erythronate + H2O = D-erythronate + phosphate." [PMID:27294321]
+synonym: "4-phospho-D-erythronate phosphatase activity" EXACT []
+is_a: GO:0016791 ! phosphatase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31118" xsd:anyURI
+created_by: dragon-ai-agent
+creation_date: 2026-01-08T02:51:49Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
