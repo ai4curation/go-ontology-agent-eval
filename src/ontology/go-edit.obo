@@ -203436,11 +203436,12 @@ is_a: GO:0000703 ! oxidized pyrimidine nucleobase lesion DNA N-glycosylase activ
 id: GO:0034044
 name: exomer complex
 namespace: cellular_component
-def: "A protein complex that forms a coat structure on vesicles involved in exocytosis of proteins from the trans-Golgi network to the cell surface; in Saccharomyces, the complex contains Chs5p, Chs6p, and Chs6p paralogues." [PMID:16498409, PMID:17000877]
-is_a: GO:0032991 ! protein-containing complex
+def: "A vesicle coat complex that mediates selective cargo transport from the trans-Golgi network (TGN) to the plasma membrane; in Saccharomyces, the complex contains Chs5p, Chs6p, and Chs6p paralogues." [PMID:16498409, PMID:17000877]
+is_a: GO:0030120 ! vesicle coat
 relationship: part_of GO:0005794 ! Golgi apparatus
 relationship: part_of GO:0030140 ! trans-Golgi network transport vesicle
 relationship: part_of GO:0031410 ! cytoplasmic vesicle
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31203" xsd:anyURI
 
 [Term]
 id: GO:0034045
