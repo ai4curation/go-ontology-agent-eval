@@ -364239,14 +364239,13 @@ creation_date: 2013-01-04T07:17:57Z
 
 [Term]
 id: GO:0061502
-name: early endosome to recycling endosome transport
+name: obsolete early endosome to recycling endosome transport
 namespace: biological_process
-def: "The directed movement of substances, in membrane-bounded vesicles, from the early sorting endosomes to the recycling endosomes." [GOC:dph, GOC:kmv, PMID:21474295]
-intersection_of: GO:0016192 ! vesicle-mediated transport
-intersection_of: has_target_end_location GO:0055037 ! recycling endosome
-intersection_of: has_target_start_location GO:0005769 ! early endosome
-intersection_of: occurs_in GO:0005737 ! cytoplasm
-property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/26386" xsd:anyURI
+def: "OBSOLETE. The directed movement of substances, in membrane-bounded vesicles, from the early sorting endosomes to the recycling endosomes." [GOC:dph, GOC:kmv, PMID:21474295]
+comment: The reason for obsoletion is that this term represents a specific step within the broader endocytic recycling pathway, which is adequately captured by GO:0032456 'endocytic recycling'.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31240" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:0032456
 created_by: dph
 creation_date: 2013-01-04T07:24:56Z
 
@@ -529157,25 +529156,29 @@ creation_date: 2014-05-02T08:59:18Z
 
 [Term]
 id: GO:1902954
-name: regulation of early endosome to recycling endosome transport
+name: obsolete regulation of early endosome to recycling endosome transport
 namespace: biological_process
-def: "Any process that modulates the frequency, rate or extent of early endosome to recycling endosome transport." [GO_REF:0000058, GOC:sjp, GOC:TermGenie, PMID:22621900]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: regulates GO:0061502 ! early endosome to recycling endosome transport
+def: "OBSOLETE. Any process that modulates the frequency, rate or extent of early endosome to recycling endosome transport." [GO_REF:0000058, GOC:sjp, GOC:TermGenie, PMID:22621900]
+comment: The reason for obsoletion is that the regulated process GO:0061502 'early endosome to recycling endosome transport' was obsoleted and merged into GO:0032456 'endocytic recycling'. This term is replaced by GO:2001135 'regulation of endocytic recycling'.
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31240" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:2001135
 created_by: sjp
 creation_date: 2014-05-02T09:06:23Z
 
 [Term]
 id: GO:1902955
-name: positive regulation of early endosome to recycling endosome transport
+name: obsolete positive regulation of early endosome to recycling endosome transport
 namespace: biological_process
-def: "Any process that activates or increases the frequency, rate or extent of early endosome to recycling endosome transport." [GO_REF:0000058, GOC:sjp, GOC:TermGenie, PMID:22621900]
+def: "OBSOLETE. Any process that activates or increases the frequency, rate or extent of early endosome to recycling endosome transport." [GO_REF:0000058, GOC:sjp, GOC:TermGenie, PMID:22621900]
+comment: The reason for obsoletion is that the regulated process GO:0061502 'early endosome to recycling endosome transport' was obsoleted and merged into GO:0032456 'endocytic recycling'. This term is replaced by GO:2001137 'positive regulation of endocytic recycling'.
 synonym: "activation of early endosome to recycling endosome transport" NARROW [GOC:TermGenie]
 synonym: "up regulation of early endosome to recycling endosome transport" EXACT [GOC:TermGenie]
 synonym: "up-regulation of early endosome to recycling endosome transport" EXACT [GOC:TermGenie]
 synonym: "upregulation of early endosome to recycling endosome transport" EXACT [GOC:TermGenie]
-intersection_of: GO:0065007 ! biological regulation
-intersection_of: positively_regulates GO:0061502 ! early endosome to recycling endosome transport
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31240" xsd:anyURI
+is_obsolete: true
+replaced_by: GO:2001137
 created_by: sjp
 creation_date: 2014-05-02T09:06:29Z
 
