@@ -612350,6 +612350,18 @@ is_a: GO:0051191 ! prosthetic group biosynthetic process
 property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31252" xsd:anyURI
 created_by: dragon-ai-agent
 
+[Term]
+id: GO:7770035
+name: phospholactate phosphatase activity
+namespace: molecular_function
+def: "Catalysis of the reaction: (2S)-2-phospholactate + H2O = (S)-lactate + phosphate." [PMID:27294321]
+synonym: "2-phospholactate phosphatase activity" EXACT []
+synonym: "(2S)-2-phospholactate phosphohydrolase activity" RELATED []
+is_a: GO:0016791 ! phosphatase activity
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31119" xsd:anyURI
+created_by: dragon-ai-agent
+creation_date: 2026-01-08T02:39:13Z
+
 [Typedef]
 id: acts_on_population_of
 name: acts on population of
