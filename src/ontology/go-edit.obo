@@ -382562,12 +382562,15 @@ creation_date: 2009-10-02T11:39:13Z
 id: GO:0070971
 name: endoplasmic reticulum exit site
 namespace: cellular_component
-def: "An endoplasmic reticulum part at which COPII-coated vesicles are produced." [NIF_Subcellular:sao124393998, PMID:15623529, PMID:16957052]
+def: "An endoplasmic reticulum membrane subdomain at which COPII-coated vesicles are produced." [NIF_Subcellular:sao124393998, PMID:15623529, PMID:16957052]
 synonym: "ER exit site" EXACT [GOC:mah]
+synonym: "ERES" EXACT []
 synonym: "transitional ER" EXACT [PMID:15623529]
 xref: NIF_Subcellular:sao124393998
-is_a: GO:0110165 ! cellular anatomical structure
+intersection_of: GO:0016020 ! membrane
+intersection_of: part_of GO:0005789 ! endoplasmic reticulum membrane
 relationship: part_of GO:0005783 ! endoplasmic reticulum
+property_value: term_tracker_item "https://github.com/geneontology/go-ontology/issues/31284" xsd:anyURI
 created_by: mah
 creation_date: 2009-10-02T12:19:23Z
 
